@@ -1,0 +1,9 @@
+android/
+.gradle-user-home/
+work/
+outputs/
+.git/
+**/__pycache__/
+**/.pytest_cache/
+**/*.sqlite3
+**/.env*

@@ -1,0 +1,15 @@
+.gradle-user-home/
+work/
+outputs/
+**/.gradle/
+**/.idea/
+**/build/
+**/local.properties
+**/__pycache__/
+**/.pytest_cache/
+**/*.sqlite3
+**/.env*
+**/venv/
+**/.venv/
+*.iml
+.vercel/

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4f0">
+<title>CareerCompass AI · Career workspace</title>
+<link rel="icon" href="compass.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m16.5 7.5-3 6-6 3 3-6z"/></symbol>
+<symbol id="home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10h-6v-7H9v7H3z"/></symbol>
+<symbol id="map" viewBox="0 0 24 24"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15m6-12v15"/></symbol>
+<symbol id="sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="10" cy="18" r="2"/></symbol>
+<symbol id="route" viewBox="0 0 24 24"><circle cx="5" cy="18" r="2"/><circle cx="19" cy="5" r="2"/><path d="M7 18h8a4 4 0 0 0 0-8H9a3 3 0 0 1 0-6h8"/></symbol>
+<symbol id="file" viewBox="0 0 24 24"><path d="M5 3h9l5 5v13H5zM14 3v6h5M8 13h8m-8 4h6"/></symbol>
+<symbol id="chat" viewBox="0 0 24 24"><path d="M4 4h16v12H9l-5 4zM8 9h8m-8 3h5"/></symbol>
+<symbol id="spark" viewBox="0 0 24 24"><path d="m12 2 2.3 7.7L22 12l-7.7 2.3L12 22l-2.3-7.7L2 12l7.7-2.3z"/></symbol>
+<symbol id="chart" viewBox="0 0 24 24"><path d="M4 20h17M7 16v-5m5 5V5m5 11V8"/></symbol>
+<symbol id="code" viewBox="0 0 24 24"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-14-2 16"/></symbol>
+<symbol id="layers" viewBox="0 0 24 24"><path d="m3 8 9-5 9 5-9 5zM3 12l9 5 9-5M3 16l9 5 9-5"/></symbol>
+<symbol id="star" viewBox="0 0 24 24"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9z"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+<symbol id="mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0m-7 7v4m-4 0h8"/></symbol>
+</svg>
+<aside class="sidebar">
+  <button class="brand" data-page="dashboard" aria-label="CareerCompass home">
+    <span class="brand-mark"><svg><use href="#compass"/></svg></span>
+    <span>CareerCompass<small>AI WORKSPACE</small></span>
+  </button>
+  <div class="nav-label">WORKSPACE</div>
+  <nav id="nav" aria-label="Main navigation"></nav>
+  <div class="sidebar-bottom">
+    <div class="side-note"><span class="note-icon"><svg><use href="#spark"/></svg></span><strong>Your career toolkit</strong><p>Explore, learn and track your next steps in one place.</p></div>
+    <button class="account" id="profileButton"><span class="avatar" id="avatar">S</span><span><strong id="profileName">Sample learner</strong><small>Local profile</small></span><span class="account-edit">Edit</span></button>
+  </div>
+</aside>
+<div class="workspace">
+  <header class="topbar"><div class="breadcrumb">Workspace <span>/</span> <strong id="crumb">Dashboard</strong></div><button class="top-profile" id="topProfile"><span class="avatar" id="topAvatar">S</span><span id="topName">Sample learner</span></button></header>
+  <main id="main" tabindex="-1"></main>
+</div>
+<nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation"></nav>
+<dialog id="modal"><div id="modalContent"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
